@@ -1,0 +1,53 @@
+{
+  "transactions": [
+    {
+      "id": "tx-de-001",
+      "type": "TRANSFER",
+      "dates": { "booked": "2026-05-05" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "EUR" },
+      "descriptions": { "original": "JDT BNPL REPAYMENT" },
+      "counterparties": [
+        { "identifiers": { "iban": "DE89370400440532013000" } }
+      ],
+      "merchantInformation": {},
+      "categories": {}
+    },
+    {
+      "id": "tx-de-002",
+      "type": "DIRECT_DEBIT",
+      "dates": { "booked": "2026-06-05" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "EUR" },
+      "descriptions": { "original": "SEPA-LASTSCHRIFT KLARNA" },
+      "counterparties": [
+        { "identifiers": { "iban": "DE89370400440532013000" } }
+      ],
+      "categories": { "pfm": { "id": "expenses:loans" } }
+    },
+    {
+      "id": "tx-de-003",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-04-12" },
+      "amount": { "value": { "unscaledValue": "-15000", "scale": 2 }, "currencyCode": "EUR" },
+      "descriptions": { "original": "REWE LEBENSMITTEL" },
+      "counterparties": [],
+      "categories": { "pfm": { "id": "expenses:food" } }
+    },
+    {
+      "id": "tx-de-004",
+      "type": "TRANSFER",
+      "dates": { "booked": "2026-04-30" },
+      "amount": { "value": { "unscaledValue": "250000", "scale": 2 }, "currencyCode": "EUR" },
+      "descriptions": { "original": "GEHALT MUSTER GMBH" },
+      "counterparties": [],
+      "categories": { "pfm": { "id": "income:salary" } }
+    },
+    {
+      "id": "tx-de-005",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-04-18" },
+      "amount": { "value": { "unscaledValue": "-90000", "scale": 2 }, "currencyCode": "EUR" },
+      "descriptions": { "original": "MIETE MAI" },
+      "counterparties": []
+    }
+  ]
+}

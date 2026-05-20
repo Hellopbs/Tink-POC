@@ -1,0 +1,3 @@
+tink官方文档：https://docs.tink.com/
+app ClientID(Sandbox App): ba78c5ced6f44200af2fea3a2f52f4e8
+app name(Sandbox App): JDT-poc

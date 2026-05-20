@@ -1,0 +1,16 @@
+{
+  "platform_account_uk": {
+    "sortCode": "20-00-00",
+    "accountNumber": "12345678",
+    "name": "JDT BNPL COLLECTIONS"
+  },
+  "platform_account_de": {
+    "iban": "DE89370400440532013000",
+    "name": "JDT BNPL COLLECTIONS"
+  },
+  "keywords": ["BNPL", "REPAYMENT", "KLARNA", "JDT", "INSTALMENT", "INSTALLMENT", "JDT-POC"],
+  "amount_tolerance": {
+    "ratio": 0.10,
+    "absolute_gbp": 5.0
+  }
+}

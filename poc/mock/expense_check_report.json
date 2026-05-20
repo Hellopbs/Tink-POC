@@ -1,0 +1,28 @@
+{
+  "id": "EC_MOCK_001",
+  "currencyCode": "GBP",
+  "monthsAnalysed": 12,
+  "expenseStreams": [
+    { "category": "HOUSING", "subcategory": "RENT", "monthlyMean": 950.0, "total12m": 11400.0 },
+    { "category": "LOANS", "subcategory": "PERSONAL_LOAN", "monthlyMean": 220.0, "total12m": 2640.0 },
+    { "category": "UTILITIES", "subcategory": "ELECTRICITY", "monthlyMean": 80.0, "total12m": 960.0 },
+    { "category": "UTILITIES", "subcategory": "INTERNET", "monthlyMean": 35.0, "total12m": 420.0 },
+    { "category": "TRANSPORT", "subcategory": "FUEL", "monthlyMean": 110.0, "total12m": 1320.0 },
+    { "category": "INSURANCE", "subcategory": "HEALTH", "monthlyMean": 45.0, "total12m": 540.0 },
+    { "category": "SUBSCRIPTIONS", "subcategory": "STREAMING", "monthlyMean": 25.0, "total12m": 300.0 },
+    { "category": "GROCERIES", "monthlyMean": 320.0, "total12m": 3840.0 },
+    { "category": "CREDIT_CARD", "monthlyMean": 80.0, "total12m": 960.0 }
+  ],
+  "summary": {
+    "totalCommittedMonthly": 1465.0,
+    "disposableIncomeMonthly": 726.67,
+    "categories": {
+      "HOUSING": 950.0,
+      "LOANS": 220.0,
+      "UTILITIES": 115.0,
+      "TRANSPORT": 110.0,
+      "INSURANCE": 45.0,
+      "SUBSCRIPTIONS": 25.0
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "UK": {
+    "dates.booked": 1.00,
+    "amount.value": 1.00,
+    "descriptions.original": 0.90,
+    "counterparties[0].identifiers.sortCode": 0.50,
+    "counterparties[0].identifiers.accountNumber": 0.50,
+    "categories.pfm.id": 0.70,
+    "merchantInformation.merchantName": 0.60
+  },
+  "DE": {
+    "dates.booked": 1.00,
+    "amount.value": 1.00,
+    "descriptions.original": 0.90,
+    "counterparties[0].identifiers.iban": 0.50,
+    "categories.pfm.id": 0.50,
+    "merchantInformation.merchantName": 0.40
+  },
+  "income_check": {
+    "salary_coverage_uk": 0.70,
+    "salary_coverage_de": 0.50
+  }
+}

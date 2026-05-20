@@ -1,0 +1,36 @@
+{
+  "id": "IC_MOCK_001",
+  "currencyCode": "GBP",
+  "incomeStreams": [
+    {
+      "streamId": "stream-1",
+      "incomeType": "SALARY",
+      "payer": "ACME LTD",
+      "stats": { "total": 24000.0, "max": 2000.0, "min": 2000.0, "mean": 2000.0, "median": 2000.0 },
+      "stability": { "monthlyCv": 0.02, "score": 0.97 },
+      "recurrence": "MONTHLY",
+      "datePattern": "25"
+    },
+    {
+      "streamId": "stream-2",
+      "incomeType": "BENEFITS",
+      "payer": "HMRC TAX CREDITS",
+      "stats": { "total": 1800.0, "mean": 150.0 },
+      "stability": { "monthlyCv": 0.15, "score": 0.7 },
+      "recurrence": "MONTHLY"
+    },
+    {
+      "streamId": "stream-3",
+      "incomeType": "OTHER",
+      "payer": "UNKNOWN",
+      "stats": { "total": 500.0, "mean": 41.7 },
+      "stability": null,
+      "recurrence": "IRREGULAR"
+    }
+  ],
+  "summary": {
+    "monthsAnalysed": 12,
+    "totalNetIncome": 26300.0,
+    "averageMonthlyIncome": 2191.67
+  }
+}

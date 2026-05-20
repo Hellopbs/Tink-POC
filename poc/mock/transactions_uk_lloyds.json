@@ -1,0 +1,150 @@
+{
+  "transactions": [
+    {
+      "id": "tx-uk-001",
+      "type": "TRANSFER",
+      "dates": { "booked": "2026-05-02" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "JDT-POC BNPL REPAYMENT 1/3" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "20-00-00", "accountNumber": "12345678" } }
+      ],
+      "merchantInformation": { "merchantName": "JDT BNPL COLLECTIONS" },
+      "categories": { "pfm": { "id": "expenses:loans" } }
+    },
+    {
+      "id": "tx-uk-002",
+      "type": "DIRECT_DEBIT",
+      "dates": { "booked": "2026-06-04" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "DD JDT INSTALMENT 2/3" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "20-00-00", "accountNumber": "12345678" } }
+      ],
+      "merchantInformation": { "merchantName": "JDT" },
+      "categories": { "pfm": { "id": "expenses:loans" } }
+    },
+    {
+      "id": "tx-uk-003",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-04-15" },
+      "amount": { "value": { "unscaledValue": "-7500", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "TESCO GROCERIES" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "20-12-99", "accountNumber": "99887766" } }
+      ],
+      "merchantInformation": { "merchantName": "TESCO" },
+      "categories": { "pfm": { "id": "expenses:food.groceries" } }
+    },
+    {
+      "id": "tx-uk-004",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-04-20" },
+      "amount": { "value": { "unscaledValue": "-95000", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "RENT MAY" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "20-22-55", "accountNumber": "55667788" } }
+      ],
+      "merchantInformation": { "merchantName": "LANDLORD LTD" },
+      "categories": { "pfm": { "id": "expenses:housing.rent" } }
+    },
+    {
+      "id": "tx-uk-005",
+      "type": "TRANSFER",
+      "dates": { "booked": "2026-04-25" },
+      "amount": { "value": { "unscaledValue": "200000", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "ACME LTD SALARY APR" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "60-16-13", "accountNumber": "31926819" } }
+      ],
+      "merchantInformation": { "merchantName": "ACME LTD" },
+      "categories": { "pfm": { "id": "income:salary" } }
+    },
+    {
+      "id": "tx-uk-006",
+      "type": "TRANSFER",
+      "dates": { "booked": "2026-05-09" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "DUPLICATE JDT-POC REPAYMENT" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "20-00-00", "accountNumber": "12345678" } }
+      ],
+      "categories": { "pfm": { "id": "expenses:loans" } }
+    },
+    {
+      "id": "tx-uk-007",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-05-30" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "RANDOM PAYMENT" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "11-22-33", "accountNumber": "00000000" } }
+      ],
+      "categories": { "pfm": { "id": "expenses:other" } }
+    },
+    {
+      "id": "tx-uk-008",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-05-04" },
+      "amount": { "value": { "unscaledValue": "-3290", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "BNPL REPAYMENT (PARTIAL ROUNDING)" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "20-00-00", "accountNumber": "12345678" } }
+      ],
+      "categories": { "pfm": { "id": "expenses:loans" } }
+    },
+    {
+      "id": "tx-uk-009",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-05-12" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "JDT BNPL REPAYMENT 1/3 ALT" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "30-99-50", "accountNumber": "11112222" } }
+      ],
+      "categories": { "pfm": { "id": "expenses:loans" } }
+    },
+    {
+      "id": "tx-uk-010",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-05-03" },
+      "amount": { "value": { "unscaledValue": "-2000", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "LADBROKES BET" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "40-15-99", "accountNumber": "55556666" } }
+      ],
+      "merchantInformation": { "merchantName": "LADBROKES" },
+      "categories": { "pfm": { "id": "expenses:gambling" } }
+    },
+    {
+      "id": "tx-uk-011",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-04-10" },
+      "amount": { "value": { "unscaledValue": "-12500", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "ATM WITHDRAWAL" },
+      "counterparties": [],
+      "merchantInformation": { "merchantName": "ATM" },
+      "categories": { "pfm": { "id": "expenses:cash" } }
+    },
+    {
+      "id": "tx-uk-012",
+      "type": "TRANSFER",
+      "dates": { "booked": "2026-06-05" },
+      "amount": { "value": { "unscaledValue": "-3300", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "" },
+      "counterparties": [
+        { "identifiers": { "sortCode": "20-00-00", "accountNumber": "12345678" } }
+      ],
+      "categories": { "pfm": { "id": "expenses:loans" } }
+    },
+    {
+      "id": "tx-uk-013",
+      "type": "PAYMENT",
+      "dates": { "booked": "2026-07-25" },
+      "amount": { "value": { "unscaledValue": "-1500", "scale": 2 }, "currencyCode": "GBP" },
+      "descriptions": { "original": "OVERDRAFT FEE" },
+      "counterparties": [],
+      "categories": { "pfm": { "id": "expenses:fees" } }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "RI_MOCK_001",
+  "currencyCode": "GBP",
+  "features": {
+    "gambling": {
+      "spend_1w": 20.0, "spend_1m": 80.0, "spend_3m": 240.0, "spend_6m": 480.0, "spend_12m": 960.0,
+      "ratio_to_income_1m": 0.04, "ratio_to_income_12m": 0.036
+    },
+    "overdraft": {
+      "days_in_overdraft_1m": 3, "days_in_overdraft_3m": 8, "days_in_overdraft_12m": 22,
+      "negative_balance_txn_count_3m": 5,
+      "balance_open_1m": 1500.0, "balance_close_1m": 480.0,
+      "balance_max_1m": 2100.0, "balance_min_1m": -120.0
+    },
+    "atm_withdrawals": {
+      "total_1m": 125.0, "total_3m": 380.0, "total_12m": 1500.0,
+      "ratio_to_expenses_1m": 0.07
+    },
+    "cash_flow": {
+      "inflow_1m": 2200.0, "outflow_1m": 1900.0, "in_out_ratio_1m": 1.157,
+      "inflow_3m": 6500.0, "outflow_3m": 6100.0
+    },
+    "loans_repayments": {
+      "loan_total_12m": 1500.0, "repayment_total_12m": 2640.0,
+      "repayment_to_loan_12m": 1.76
+    },
+    "collections": {
+      "repayment_count_12m": 0, "repayment_amount_12m": 0.0
+    },
+    "transaction_stats": {
+      "tx_count_1m": 78, "tx_count_3m": 220, "tx_count_12m": 880,
+      "avg_amount_1m": 24.3
+    }
+  },
+  "feature_groups_with_values": [
+    "gambling", "overdraft", "atm_withdrawals", "cash_flow", "loans_repayments", "transaction_stats"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "AVR_MOCK_001",
+  "accountVerification": {
+    "accountHolder": { "name": "John Doe" },
+    "account": {
+      "iban": "GB29NWBK60161331926819",
+      "sortCode": "60-16-13",
+      "accountNumber": "31926819",
+      "currencyCode": "GBP"
+    },
+    "verificationStatus": "VERIFIED",
+    "providerName": "lloyds-sandbox"
+  },
+  "createdAt": "2026-05-15T10:00:00Z"
+}
